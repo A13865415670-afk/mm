@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>布朗诉托皮卡教育局案 - 网页设计展示</title>
+    <style>
+        :root {
+            --primary-color: #1a4b8c;
+            --secondary-color: #c8102e;
+            --accent-color: #f2a900;
+            --light-color: #f5f5f5;
+            --dark-color: #333;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: var(--light-color);
+            color: var(--dark-color);
+            line-height: 1.6;
+        }
+        
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        h2 {
+            color: var(--primary-color);
+            margin: 2rem 0 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--accent-color);
+        }
+        
+        h3 {
+            color: var(--secondary-color);
+            margin: 1.5rem 0 1rem;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        .section {
+            background: white;
+            border-radius: 8px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        
+        .designer-info {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        .designer-info h2 {
+            color: var(--secondary-color);
+        }
+        
+        .tools-list, .process-list {
+            margin-left: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .tools-list li, .process-list li {
+            margin-bottom: 0.5rem;
+        }
+        
+        .case-info {
+            background-color: #f9f9f9;
+            padding: 1.5rem;
+            border-left: 4px solid var(--primary-color);
+            margin-bottom: 1.5rem;
+        }
+        
+        .case-info h3 {
+            margin-top: 0;
+        }
+        
+        .knowledge-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        
+        .knowledge-card {
+            background-color: white;
+            border-radius: 6px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            border-top: 4px solid var(--accent-color);
+        }
+        
+        .term-list, .phrase-list, .sentence-list {
+            margin-left: 1rem;
+        }
+        
+        .term-list li, .phrase-list li, .sentence-list li {
+            margin-bottom: 0.8rem;
+        }
+        
+        .chinese {
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+        
+        .english {
+            color: var(--dark-color);
+        }
+        
+        .sentence-item {
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            background-color: #f9f9f9;
+            border-radius: 6px;
+            border-left: 4px solid var(--accent-color);
+        }
+        
+        .highlight {
+            background-color: rgba(242, 169, 0, 0.2);
+            padding: 0.2rem 0.4rem;
+            border-radius: 4px;
+        }
+        
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 1rem;
+            }
+            
+            .section {
+                padding: 1.5rem;
+            }
+            
+            .knowledge-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>布朗诉托皮卡教育局案</h1>
+        <p>Brown et al. v. Board of Education of Topeka et al.</p>
+    </header>
+    
+    <div class="container">
+        <div class="section designer-info">
+            <h2>设计者：吕乐辰</h2>
+        </div>
+        
+        <div class="section">
+            <h2>1. 设计工具、方法、过程</h2>
+            
+            <h3>设计工具</h3>
+            <ul class="tools-list">
+                <li><span class="chinese">HTML5:</span> 构建网页结构和内容</li>
+                <li><span class="chinese">CSS3:</span> 设计网页样式和布局</li>
+                <li><span class="chinese">JavaScript:</span> 实现交互功能</li>
+                <li><span class="chinese">Visual Studio Code:</span> 代码编辑工具</li>
+                <li><span class="chinese">Adobe Color:</span> 配色方案设计</li>
+            </ul>
+            
+            <h3>设计方法</h3>
+            <ul class="tools-list">
+                <li><span class="chinese">响应式设计:</span> 确保在不同设备上都能良好显示</li>
+                <li><span class="chinese">内容优先:</span> 以清晰呈现信息为核心</li>
+                <li><span class="chinese">用户友好:</span> 注重用户体验和易用性</li>
+                <li><span class="chinese">色彩心理学:</span> 使用适当的颜色传达信息</li>
+            </ul>
+            
+            <h3>设计过程</h3>
+            <ol class="process-list">
+                <li><span class="chinese">需求分析:</span> 分析项目要求和目标用户</li>
+                <li><span class="chinese">内容规划:</span> 确定需要展示的内容和结构</li>
+                <li><span class="chinese">原型设计:</span> 创建网页布局草图</li>
+                <li><span class="chinese">视觉设计:</span> 确定配色方案和字体选择</li>
+                <li><span class="chinese">编码实现:</span> 使用HTML、CSS和JavaScript编写代码</li>
+                <li><span class="chinese">测试优化:</span> 在不同设备和浏览器上测试并优化</li>
+            </ol>
+        </div>
+        
+        <div class="section">
+            <h2>2. 法庭意见书要素 (Elements of Court Opinion)</h2>
+            
+            <div class="case-info">
+                <h3>Case Information</h3>
+                <p><strong>Case Name:</strong> Brown et al. v. Board of Education of Topeka et al.</p>
+                <p><strong>Citation:</strong> 347 U.S. 483 (1954)</p>
+                <p><strong>Court:</strong> Supreme Court of the United States</p>
+                <p><strong>Argued:</strong> December 9, 1952; Reargued December 8, 1953</p>
+                <p><strong>Decided:</strong> May 17, 1954</p>
+            </div>
+            
+            <h3>Parties Involved</h3>
+            <p><strong>Appellants:</strong> Minor children of the Negro race through their legal representatives</p>
+            <p><strong>Appellees:</strong> Boards of Education from Kansas, South Carolina, Virginia, and Delaware</p>
+            
+            <h3>Legal Question</h3>
+            <p>Does segregation of children in public schools solely on the basis of race, even though the physical facilities and other "tangible" factors may be equal, deprive the children of the minority group of equal educational opportunities?</p>
+            
+            <h3>Background</h3>
+            <p>The cases originated from four states (Kansas, South Carolina, Virginia, and Delaware) where African American children were denied admission to schools attended by white children under laws requiring or permitting racial segregation.</p>
+            
+            <h3>Previous Doctrine</h3>
+            <p>The "separate but equal" doctrine established in <em>Plessy v. Ferguson</em> (1896) had been applied to public education, allowing racial segregation if facilities were substantially equal.</p>
+            
+            <h3>Court's Ruling</h3>
+            <p>The Supreme Court unanimously held that "in the field of public education the doctrine of 'separate but equal' has no place. Separate educational facilities are inherently unequal."</p>
+            
+            <h3>Legal Basis</h3>
+            <p>The Court found that segregation deprived African American children of equal protection of the laws guaranteed by the Fourteenth Amendment.</p>
+            
+            <h3>Key Reasoning</h3>
+            <ul>
+                <li>Education is essential to good citizenship and success in life</li>
+                <li>Segregation generates feelings of inferiority in minority children</li>
+                <li>The psychological impact of segregation affects learning motivation</li>
+                <li>Modern authority supports the detrimental effects of segregation</li>
+            </ul>
+        </div>
+        
+        <div class="section">
+            <h2>3. 双语知识库 (Bilingual Knowledge Base)</h2>
+            
+            <div class="knowledge-grid">
+                <div class="knowledge-card">
+                    <h3>术语 (20 Terms)</h3>
+                    <ul class="term-list">
+                        <li><span class="chinese">最高法院</span> - <span class="english">Supreme Court</span></li>
+                        <li><span class="chinese">上诉人</span> - <span class="english">Appellants</span></li>
+                        <li><span class="chinese">被上诉人</span> - <span class="english">Appellees</span></li>
+                        <li><span class="chinese">种族隔离</span> - <span class="english">Racial Segregation</span></li>
+                        <li><span class="chinese">平等保护</span> - <span class="english">Equal Protection</span></li>
+                        <li><span class="chinese">第十四修正案</span> - <span class="english">Fourteenth Amendment</span></li>
+                        <li><span class="chinese">隔离但平等</span> - <span class="english">Separate but Equal</span></li>
+                        <li><span class="chinese">公立教育</span> - <span class="english">Public Education</span></li>
+                        <li><span class="chinese">法律意见书</span> - <span class="english">Court Opinion</span></li>
+                        <li><span class="chinese">合宪性</span> - <span class="english">Constitutionality</span></li>
+                        <li><span class="chinese">法庭之友</span> - <span class="english">Amicus Curiae</span></li>
+                        <li><span class="chinese">管辖权</span> - <span class="english">Jurisdiction</span></li>
+                        <li><span class="chinese">先例</span> - <span class="english">Precedent</span></li>
+                        <li><span class="chinese">推翻判决</span> - <span class="english">Overrule</span></li>
+                        <li><span class="chinese">原告</span> - <span class="english">Plaintiffs</span></li>
+                        <li><span class="chinese">被告</span> - <span class="english">Defendants</span></li>
+                        <li><span class="chinese">诉讼</span> - <span class="english">Lawsuit</span></li>
+                        <li><span class="chinese">口头辩论</span> - <span class="english">Oral Argument</span></li>
+                        <li><span class="chinese">案情摘要</span> - <span class="english">Brief</span></li>
+                        <li><span class="chinese">判决</span> - <span class="english">Decision/Ruling</span></li>
+                    </ul>
+                </div>
+                
+                <div class="knowledge-card">
+                    <h3>短语 (10 Phrases)</h3>
+                    <ul class="phrase-list">
+                        <li><span class="chinese">剥夺平等保护</span> - <span class="english">Deprive of equal protection</span></li>
+                        <li><span class="chinese">本质上不平等</span> - <span class="english">Inherently unequal</span></li>
+                        <li><span class="chinese">法律制裁</span> - <span class="english">Sanction of law</span></li>
+                        <li><span class="chinese">心理影响</span> - <span class="english">Psychological impact</span></li>
+                        <li><span class="chinese">教育机会</span> - <span class="english">Educational opportunities</span></li>
+                        <li><span class="chinese">集体诉讼</span> - <span class="english">Class action</span></li>
+                        <li><span class="chinese">正当程序条款</span> - <span class="english">Due Process Clause</span></li>
+                        <li><span class="chinese">有形因素</span> - <span class="english">Tangible factors</span></li>
+                        <li><span class="chinese">下级法院</span> - <span class="english">Lower court</span></li>
+                        <li><span class="chinese">司法审查</span> - <span class="english">Judicial review</span></li>
+                    </ul>
+                </div>
+                
+                <div class="knowledge-card">
+                    <h3>典型句型 (5 Typical Sentences)</h3>
+                    <div class="sentence-list">
+                        <div class="sentence-item">
+                            <p class="chinese">本院认为，在公立教育领域，"隔离但平等"的原则没有立足之地。</p>
+                            <p class="english">"We conclude that in the field of public education the doctrine of 'separate but equal' has no place."</p>
+                        </div>
+                        <div class="sentence-item">
+                            <p class="chinese">我们裁定，原告们因所控诉的种族隔离而被剥夺了法律平等保护的权利。</p>
+                            <p class="english">"We hold that the plaintiffs and others similarly situated for whom the actions have been brought are, by reason of the segregation complained of, deprived of the equal protection of the laws."</p>
+                        </div>
+                        <div class="sentence-item">
+                            <p class="chinese">基于前述理由，本院认为无需讨论此种种族隔离是否还违反了第十四修正案的正当程序条款。</p>
+                            <p class="english">"For the reasons stated, we find it unnecessary to discuss whether such segregation also violates the Due Process Clause of the Fourteenth Amendment."</p>
+                        </div>
+                        <div class="sentence-item">
+                            <p class="chinese">本院撤销原判，发回下级法院根据本意见进一步审理。</p>
+                            <p class="english">"The judgment below is reversed and the case is remanded to the lower court for further proceedings consistent with this opinion."</p>
+                        </div>
+                        <div class="sentence-item">
+                            <p class="chinese">兹命令如下：各案将重新列入备审案件目录，并请各方就此前本院提出的问题4和5进行进一步辩论。</p>
+                            <p class="english">"It is so ordered: The cases are restored to the docket, and the parties are requested to present further argument on Questions 4 and 5 previously propounded by the Court."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>布朗诉托皮卡教育局案网页设计展示 &copy; 2023</p>
+    </footer>
+</body>
+</html>
